@@ -2,7 +2,7 @@
 layout: post
 title: "Öğretmenler AI Duygu Günlüğü ile birlikte öğreniyor"
 description: "Güney Kore'nin Daejeon kentindeki bir öğretmen öğrenme topluluğu, High Tech × High Touch eğitiminde seamspace AI Duygu Günlüğü'nü birlikte deneyimledi."
-date: 2026-11-30 00:00:00 +0900
+date: 2024-10-26 00:00:00 +0900
 lang: tr
 ref: teachers-learning-together-ai-emotion-diary/
 thumbnail: /assets/images/teachers-learning-together-ai-emotion-diary/01.jpg

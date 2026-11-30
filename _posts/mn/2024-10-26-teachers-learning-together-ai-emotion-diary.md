@@ -2,7 +2,7 @@
 layout: post
 title: "Багш нар хамтдаа суралцсан AI Сэтгэл Хөдлөлийн Өдрийн Тэмдэглэл"
 description: "Өмнөд Солонгосын Дэжон хотын багш нарын сургалтын нийгэмлэг High Tech × High Touch сургалтаар seamspace AI Сэтгэл Хөдлөлийн Өдрийн Тэмдэглэлийг хамтдаа туршиж үзсэн тохиолдол."
-date: 2026-11-30 00:00:00 +0900
+date: 2024-10-26 00:00:00 +0900
 lang: mn
 ref: teachers-learning-together-ai-emotion-diary/
 thumbnail: /assets/images/teachers-learning-together-ai-emotion-diary/01.jpg

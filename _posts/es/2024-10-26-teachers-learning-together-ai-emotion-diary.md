@@ -2,7 +2,7 @@
 layout: post
 title: "Maestros aprendiendo juntos con el Diario de Emociones con IA"
 description: "Una comunidad de aprendizaje docente de Daejeon, Corea, exploró juntos el Diario de Emociones con IA de seamspace en una formación High Tech × High Touch."
-date: 2026-11-30 00:00:00 +0900
+date: 2024-10-26 00:00:00 +0900
 lang: es
 ref: teachers-learning-together-ai-emotion-diary/
 thumbnail: /assets/images/teachers-learning-together-ai-emotion-diary/01.jpg

@@ -2,7 +2,7 @@
 layout: post
 title: "教師がAI感情日記と共に学ぶ"
 description: "韓国・大田の教師学習コミュニティが、ハイテク×ハイタッチ研修でseamspace AI感情日記を一緒に体験した事例です。"
-date: 2026-11-30 00:00:00 +0900
+date: 2024-10-26 00:00:00 +0900
 lang: ja
 ref: teachers-learning-together-ai-emotion-diary/
 thumbnail: /assets/images/teachers-learning-together-ai-emotion-diary/01.jpg

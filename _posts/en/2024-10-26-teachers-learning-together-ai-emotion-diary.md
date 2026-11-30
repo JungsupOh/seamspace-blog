@@ -2,7 +2,7 @@
 layout: post
 title: "Teachers Learning Together with AI Emotion Diary"
 description: "A teacher learning community in Daejeon, Korea, explored seamspace AI Emotion Diary together in a High Tech × High Touch training session."
-date: 2026-11-30 00:00:00 +0900
+date: 2024-10-26 00:00:00 +0900
 lang: en
 ref: teachers-learning-together-ai-emotion-diary/
 thumbnail: /assets/images/teachers-learning-together-ai-emotion-diary/01.jpg

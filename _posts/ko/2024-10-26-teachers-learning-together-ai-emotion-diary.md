@@ -2,7 +2,7 @@
 layout: post
 title: "교사들이 함께 배운 AI 마음일기"
 description: "대전 지역 교사 학습공동체가 'High Tech × High Touch' 개념 아래 seamspace AI 마음일기를 체험하고 공유한 연수 사례입니다."
-date: 2026-11-30 00:00:00 +0900
+date: 2024-10-26 00:00:00 +0900
 lang: ko
 ref: teachers-learning-together-ai-emotion-diary/
 thumbnail: /assets/images/teachers-learning-together-ai-emotion-diary/01.jpg
